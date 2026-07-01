@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2028年ストレスチェック対策LP | 社労士が導く健康経営への航海図</title>
+  <meta name="description" content="2028年ストレスチェック完全義務化に向けて、現状診断から体制設計、規程整備、個人ケア、集団分析、健康経営優良法人認定まで。社労士が伴走するストレスチェック対策LPです。" />
+  <style>
+    :root{
+      --bg:#f7f4ea;
+      --bg-deep:#06213c;
+      --navy:#123b63;
+      --navy-2:#1e567f;
+      --gold:#caa35b;
+      --gold-soft:#f2dfb4;
+      --sky:#dff0f6;
+      --teal:#2b777e;
+      --text:#1d2733;
+      --muted:#556270;
+      --card:#ffffff;
+      --danger:#c94f4f;
+      --success:#2c7b57;
+      --shadow:0 16px 38px rgba(15,33,53,.12);
+      --radius:22px;
+      --max:1180px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;
+      color:var(--text);
+      background:linear-gradient(180deg,#f5f1e5 0%,#f8fbfd 45%,#eef7fb 100%);
+      line-height:1.7;
+    }
+    img{max-width:100%;display:block}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(calc(100% - 32px),var(--max));margin-inline:auto}
+    .section{padding:72px 0}
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;
+      background:rgba(255,255,255,.7);border:1px solid rgba(18,59,99,.12);color:var(--navy);font-weight:700;font-size:.92rem;
+      backdrop-filter: blur(6px);
+    }
+    .section h2{font-size:clamp(1.9rem,4vw,3rem);line-height:1.25;margin:18px 0 14px;color:var(--navy)}
+    .lead{font-size:1.05rem;color:var(--muted);max-width:850px}
+    .site-header{
+      position:sticky;top:0;z-index:20;background:rgba(247,244,234,.88);backdrop-filter: blur(12px);
+      border-bottom:1px solid rgba(18,59,99,.08);
+    }
+    .header-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy)}
+    .brand-badge{
+      width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:#fff;
+      background:linear-gradient(135deg,var(--navy),var(--navy-2));box-shadow:var(--shadow);font-size:1.2rem
+    }
+    .nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+    .nav a{font-weight:700;color:#2c465d;font-size:.95rem}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;
+      font-weight:800;transition:.2s ease;border:1px solid transparent;cursor:pointer
+    }
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;box-shadow:var(--shadow)}
+    .btn-secondary{background:#fff;color:var(--navy);border-color:rgba(18,59,99,.18)}
+    .hero{
+      position:relative;overflow:hidden;padding:68px 0 40px;
+      background:
+       radial-gradient(circle at 10% 15%, rgba(198,233,244,.9), transparent 25%),
+       radial-gradient(circle at 80% 20%, rgba(243,220,171,.45), transparent 18%),
+       linear-gradient(180deg,#f5f1e5 0%,#eff8fb 65%,#eef8fc 100%);
+    }
+    .hero:before,.hero:after{
+      content:"";position:absolute;border-radius:50%;filter:blur(30px);opacity:.26;pointer-events:none;
+    }
+    .hero:before{width:220px;height:220px;background:#b0dde8;top:-40px;right:4%}
+    .hero:after{width:180px;height:180px;background:#e9d2a2;bottom:20px;left:-30px}
+    .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:34px;align-items:center}
+    .hero h1{font-size:clamp(2.3rem,5vw,4.25rem);line-height:1.1;color:var(--bg-deep);margin:18px 0 18px;letter-spacing:-.02em}
+    .hero p{font-size:1.06rem;color:#425366;max-width:720px}
+    .hero-points{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
+    .hero-points .point{
+      background:rgba(255,255,255,.78);border:1px solid rgba(18,59,99,.1);padding:16px;border-radius:16px;box-shadow:var(--shadow)
+    }
+    .point strong{display:block;color:var(--navy);font-size:1.15rem}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .panel{
+      background:rgba(255,255,255,.92);border:1px solid rgba(18,59,99,.12);border-radius:var(--radius);box-shadow:var(--shadow)
+    }
+    .media-stack{display:grid;gap:18px}
+    .image-card{overflow:hidden}
+    .image-card img{width:100%;height:auto}
+    .card-pad{padding:18px}
+    .meta{font-size:.95rem;color:var(--muted)}
+    .caption{font-size:.92rem;color:var(--muted)}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:32px}
+    .stat{padding:24px;border-radius:18px;background:#fff;border:1px solid rgba(18,59,99,.1);box-shadow:var(--shadow)}
+    .stat .num{font-size:clamp(1.8rem,4vw,2.7rem);font-weight:900;color:var(--navy);line-height:1.1}
+    .stat small{display:block;margin-top:8px;color:var(--muted)}
+    .problem-grid,.solution-grid,.benefit-grid,.flow-grid,.faq-grid,.asset-grid,.pricing-grid,.cta-grid{display:grid;gap:20px}
+    .problem-grid{grid-template-columns:1.05fr .95fr;align-items:start}
+    .card{background:#fff;border:1px solid rgba(18,59,99,.1);border-radius:22px;box-shadow:var(--shadow);padding:24px}
+    .card h3{margin:0 0 10px;color:var(--navy);font-size:1.25rem}
+    .list{display:grid;gap:10px;padding:0;margin:0;list-style:none}
+    .list li{display:flex;gap:12px;align-items:flex-start;color:#2f4152}
+    .icon{
+      flex:0 0 28px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.95rem;color:var(--navy);
+      background:linear-gradient(135deg,var(--gold-soft),#fff7de);border:1px solid rgba(202,163,91,.35)
+    }
+    .timeline{display:grid;gap:14px}
+    .timeline .row{
+      display:grid;grid-template-columns:130px 1fr;gap:14px;align-items:start;padding:14px 16px;border-radius:16px;background:#f7fbfd;border:1px solid rgba(18,59,99,.08)
+    }
+    .timeline .year{font-weight:900;color:var(--navy);font-size:1.05rem}
+    .band{
+      background:linear-gradient(135deg,var(--navy),#0a2745);color:#fff;position:relative;overflow:hidden
+    }
+    .band .container{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;padding:32px 0}
+    .band p{margin:8px 0 0;color:rgba(255,255,255,.82)}
+    .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:28px}
+    .step{
+      background:linear-gradient(180deg,#fff 0%,#f8fbfd 100%);border:1px solid rgba(18,59,99,.1);border-radius:20px;padding:22px;box-shadow:var(--shadow)
+    }
+    .step .num{
+      width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-weight:900;color:#fff;
+      background:linear-gradient(135deg,var(--navy),var(--teal));margin-bottom:14px
+    }
+    .step p{margin:0;color:var(--muted);font-size:.96rem}
+    .step strong{display:block;color:var(--navy);font-size:1.06rem;margin-bottom:8px}
+    .benefit-grid{grid-template-columns:repeat(2,1fr)}
+    .benefit-grid .card{height:100%}
+    .quote{
+      margin-top:20px;padding:18px 20px;border-left:4px solid var(--gold);background:#fff8e8;border-radius:14px;color:#2c4456;font-weight:700
+    }
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+    .service{padding:24px;border-radius:22px;background:#fff;border:1px solid rgba(18,59,99,.1);box-shadow:var(--shadow)}
+    .service .tag{display:inline-flex;padding:6px 10px;border-radius:999px;background:#eef8fc;color:var(--navy);font-size:.82rem;font-weight:800;margin-bottom:12px}
+    .service h3{margin:0 0 8px;font-size:1.15rem;color:var(--navy)}
+    .service p{margin:0;color:var(--muted)}
+    .flow-grid{grid-template-columns:1.02fr .98fr;align-items:center}
+    .video-card video{width:100%;display:block;border-radius:18px;background:#0b2037}
+    .pricing-grid{grid-template-columns:repeat(3,1fr);margin-top:24px}
+    .price-card{padding:26px;border-radius:22px;background:#fff;border:1px solid rgba(18,59,99,.1);box-shadow:var(--shadow);position:relative;overflow:hidden}
+    .price-card.highlight{border-color:rgba(202,163,91,.55);box-shadow:0 18px 40px rgba(202,163,91,.18)}
+    .price-card .label{display:inline-flex;padding:6px 10px;border-radius:999px;background:#eef8fc;color:var(--navy);font-weight:800;font-size:.82rem}
+    .price-card .price{font-size:clamp(2rem,4vw,2.8rem);font-weight:900;color:var(--navy);line-height:1.1;margin:16px 0 8px}
+    .price-card .note{font-size:.92rem;color:var(--muted)}
+    .asset-grid{grid-template-columns:1fr 1fr;margin-top:24px}
+    .asset-card a.inline{display:inline-flex;gap:8px;align-items:center;color:var(--navy);font-weight:800;margin-top:12px}
+    .faq-grid{grid-template-columns:1fr 1fr;margin-top:24px}
+    details{background:#fff;border:1px solid rgba(18,59,99,.1);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow)}
+    summary{cursor:pointer;font-weight:800;color:var(--navy)}
+    details p{margin:12px 0 0;color:var(--muted)}
+    .cta{padding:84px 0;background:linear-gradient(135deg,#123b63 0%,#1d5b7d 55%,#2b777e 100%);color:#fff;position:relative;overflow:hidden}
+    .cta:before{content:"";position:absolute;inset:auto auto -120px -120px;width:280px;height:280px;background:rgba(255,255,255,.07);border-radius:50%}
+    .cta:after{content:"";position:absolute;inset:-80px -80px auto auto;width:220px;height:220px;background:rgba(255,255,255,.06);border-radius:50%}
+    .cta-grid{grid-template-columns:1.15fr .85fr;align-items:center}
+    .cta h2,.cta p{color:#fff}
+    .cta .panel{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.18);color:#fff}
+    .contact-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+    .contact-list li{padding:12px 14px;background:rgba(255,255,255,.08);border-radius:14px}
+    .footer{padding:28px 0;background:#08213a;color:rgba(255,255,255,.8);font-size:.92rem}
+    .kome{font-size:.84rem;color:#6c7783}
+    .sticky-cta{
+      position:fixed;right:18px;bottom:18px;z-index:30;display:inline-flex;gap:10px;align-items:center;
+      padding:13px 18px;border-radius:999px;background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;box-shadow:0 14px 35px rgba(18,59,99,.32);font-weight:800
+    }
+    @media (max-width: 1080px){
+      .hero-grid,.problem-grid,.flow-grid,.cta-grid,.band .container{grid-template-columns:1fr}
+      .steps,.service-grid,.pricing-grid,.asset-grid,.benefit-grid,.faq-grid,.stats{grid-template-columns:repeat(2,1fr)}
+      .hero-points{grid-template-columns:1fr}
+    }
+    @media (max-width: 720px){
+      .nav{display:none}
+      .section{padding:58px 0}
+      .hero{padding-top:38px}
+      .steps,.service-grid,.pricing-grid,.asset-grid,.benefit-grid,.faq-grid,.stats{grid-template-columns:1fr}
+      .timeline .row{grid-template-columns:1fr}
+      .header-inner{padding:10px 0}
+      .sticky-cta{left:12px;right:12px;justify-content:center;bottom:12px}
+      .container{width:min(calc(100% - 24px),var(--max))}
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge">⚓</span>
+        <span>ストレスチェック対策LP</span>
+      </a>
+      <nav class="nav">
+        <a href="#challenge">課題</a>
+        <a href="#steps">5ステップ</a>
+        <a href="#service">支援内容</a>
+        <a href="#cost">費用感</a>
+        <a href="#contact" class="btn btn-primary">無料相談</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">2028年完全義務化に備える / 健康経営への航海図</span>
+          <h1>ストレスチェック対策を、<br>顧問先の<strong style="color:var(--navy-2)">強み</strong>へ変える。</h1>
+          <p>
+            「やらなければいけない義務対応」で終わらせず、
+            現状診断・体制設計・規程整備・個人ケア・集団分析まで一気通貫で伴走。
+            社労士が“検査する人”ではなく“制度を機能させる人”として価値を発揮するための、
+            ストレスチェック対策LPです。
+          </p>
+          <div class="hero-points">
+            <div class="point"><strong>2028年4月1日</strong><span>全事業場での完全義務化に向けた準備を先回り</span></div>
+            <div class="point"><strong>5ステップ支援</strong><span>現状把握から職場改善PDCAまで段階的に支援</span></div>
+            <div class="point"><strong>健康経営へ接続</strong><span>義務対応を、採用・定着・認定支援へつなげる</span></div>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">無料相談を申し込む</a>
+            <a class="btn btn-secondary" href="#materials">資料を見る</a>
+          </div>
+        </div>
+        <div class="media-stack">
+          <div class="panel image-card">
+            <img src="assets/stress-check-map.jpg" alt="2028年ストレスチェック完全義務化の航海図インフォグラフィック">
+            <div class="card-pad">
+              <div class="meta">メインビジュアル</div>
+              <div class="caption">アップロードいただいた「健康経営への航海図」をそのまま活かし、LP全体を海図・航海の世界観で統一しています。</div>
+            </div>
+          </div>
+          <div class="panel card-pad video-card">
+            <div class="meta" style="margin-bottom:10px">紹介動画</div>
+            <video controls playsinline preload="metadata" poster="assets/stress-check-map.jpg">
+              <source src="assets/stress-check-2028.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="stats">
+          <div class="stat"><div class="num">883件</div><small>2023年度 精神障害の労災決定件数（過去最多）</small></div>
+          <div class="stat"><div class="num">50人未満</div><small>従来は努力義務だった小規模事業場も対応準備が必要</small></div>
+          <div class="stat"><div class="num">5段階</div><small>現状棚卸し〜集団分析・職場改善までの実務支援フロー</small></div>
+          <div class="stat"><div class="num">3フェーズ</div><small>現状診断・体制設計支援・年次PDCAサポートへ拡張</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="challenge" class="section">
+      <div class="container problem-grid">
+        <div>
+          <span class="eyebrow">なぜ今、対策が必要か</span>
+          <h2>「義務化対応」は、<br>小規模事業場ほど差が出るテーマです。</h2>
+          <p class="lead">
+            1人の不調が組織全体に与える影響は、企業規模が小さいほど大きくなります。
+            今回のテーマは単なる法対応ではなく、離職・休職・採用難・職場トラブルを未然に防ぐための予防投資です。
+          </p>
+          <div class="card">
+            <h3>法改正の全体像</h3>
+            <div class="timeline">
+              <div class="row"><div class="year">〜2025年4月</div><div>50人以上は義務、50人未満は努力義務。</div></div>
+              <div class="row"><div class="year">2025年5月14日</div><div>「全事業場への拡大」が法律に明記。</div></div>
+              <div class="row"><div class="year">2026年6月</div><div>現時点の航行位置。今のうちに準備を始める段階。</div></div>
+              <div class="row"><div class="year">2028年4月1日</div><div>全事業場で完全義務化（資料ベースの想定施行日）。</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>よくある悩み</h3>
+          <ul class="list">
+            <li><span class="icon">!</span><div>50人未満なので、どこまで準備すべきか分からない。</div></li>
+            <li><span class="icon">!</span><div>産業医や実施者の確保、外部機関との調整が不安。</div></li>
+            <li><span class="icon">!</span><div>就業規則・関連規程が現状に合っていない。</div></li>
+            <li><span class="icon">!</span><div>高ストレス者対応や相談導線をどう設計すべきか悩む。</div></li>
+            <li><span class="icon">!</span><div>実施して終わりになり、集団分析や職場改善に結びつかない。</div></li>
+          </ul>
+          <div class="quote">社労士の価値は「検査する人」ではなく、「制度を機能させる人」として関わることにあります。</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container">
+        <div>
+          <h2 style="margin:0;color:#fff;font-size:clamp(1.7rem,4vw,2.5rem)">顧問先の「法対応」を、<br>「健康経営」「採用力強化」へつなげる。</h2>
+          <p>コスト負担として語るのではなく、メンタル不調による損失を防ぐ予防投資として提案することで、経営者の納得感は大きく変わります。</p>
+        </div>
+        <a href="#service" class="btn btn-secondary">支援内容を見る</a>
+      </div>
+    </section>
+
+    <section id="steps" class="section">
+      <div class="container">
+        <span class="eyebrow">社労士が伴走する5ステップ</span>
+        <h2>現状把握から職場改善PDCAまで、<br>段階的に進める実務支援フロー。</h2>
+        <p class="lead">
+          いきなり制度導入に進まず、現状の棚卸しからスタート。
+          顧問先の規模・体制・予算・目的に応じて最適な進め方を設計します。
+        </p>
+
+        <div class="steps">
+          <div class="step"><div class="num">1</div><strong>現状把握チェック</strong><p>従業員数・産業医の有無・就業規則や関連規程の状態を整理し、準備状況を可視化します。</p></div>
+          <div class="step"><div class="num">2</div><strong>実施体制の設計</strong><p>コスト重視・バランス型・効果重視など、事業場に合った方式を比較しながら選定します。</p></div>
+          <div class="step"><div class="num">3</div><strong>規程整備</strong><p>実施規程、高ストレス者対応フロー、不利益取扱い禁止規定などを整え、トラブル予防の安全網をつくります。</p></div>
+          <div class="step"><div class="num">4</div><strong>個人ケア設計</strong><p>結果フィードバックの質向上、相談しやすい外部導線づくり、管理職の気づく目の育成を支援します。</p></div>
+          <div class="step"><div class="num">5</div><strong>集団分析・職場改善</strong><p>ストレス要因の傾向把握から、業務フロー改善・配置見直し・PDCA構築まで伴走します。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container benefit-grid">
+        <div class="card">
+          <h3>社労士にとってのメリット</h3>
+          <ul class="list">
+            <li><span class="icon">✓</span><div>「検査の手配」ではなく、「制度設計・導入プロデュース」へ価値提供を広げられる。</div></li>
+            <li><span class="icon">✓</span><div>就業規則・規程整備、外部機関調整、個人ケア導線など周辺支援まで提案可能。</div></li>
+            <li><span class="icon">✓</span><div>健康経営優良法人認定支援や採用・定着支援へ、継続的に関与できる。</div></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>顧問先にとってのメリット</h3>
+          <ul class="list">
+            <li><span class="icon">✓</span><div>法改正への備えを先回りでき、担当者の不安と負担を減らせる。</div></li>
+            <li><span class="icon">✓</span><div>メンタル不調による休職・離職・残業代替負担などの損失を抑えやすい。</div></li>
+            <li><span class="icon">✓</span><div>集団分析から職場環境改善につなげ、働きやすい組織づくりへ前進できる。</div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="service" class="section">
+      <div class="container">
+        <span class="eyebrow">支援メニュー</span>
+        <h2>必要なところから始められる、<br>ストレスチェック対策の伴走支援。</h2>
+        <div class="service-grid">
+          <article class="service"><span class="tag">Phase 1</span><h3>現状診断チェック</h3><p>顧問先訪問時に追加できる簡易チェックで、従業員数・実施者・規程・導線などの課題を整理します。</p></article>
+          <article class="service"><span class="tag">Phase 2</span><h3>実施体制の設計支援</h3><p>厚労省システム、無料ツール＋スポット支援、実施機関活用などを比較し、最適な運用体制を設計します。</p></article>
+          <article class="service"><span class="tag">Phase 2</span><h3>就業規則・規程整備</h3><p>実施規程、個人情報取扱い、高ストレス者面接指導の流れ、不利益取扱い禁止の整備まで支援します。</p></article>
+          <article class="service"><span class="tag">Phase 2</span><h3>個人ケア導線の設計</h3><p>結果通知後のセルフケア案内、相談窓口の整備、管理職の気づく目づくりなどをセットで整えます。</p></article>
+          <article class="service"><span class="tag">Phase 3</span><h3>集団分析・職場改善</h3><p>分析結果の読み解き、業務・配置・コミュニケーション面での改善提案、継続支援を行います。</p></article>
+          <article class="service"><span class="tag">Phase 3</span><h3>健康経営優良法人支援</h3><p>ストレスチェック対応を入口に、健康経営の体制づくりや認定取得支援まで接続します。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container flow-grid">
+        <div>
+          <span class="eyebrow">提案のしかた</span>
+          <h2>「コスト負担」ではなく、<br>「予防投資」として伝える。</h2>
+          <p class="lead">
+            「法律だからやらなければいけません」だけでは、経営者には“やらされ感”しか残りません。
+            「メンタル不調による損失を防ぐ予防投資です」と伝えることで、コスト感を投資感へ変えることができます。
+          </p>
+          <div class="card">
+            <h3>提案メッセージ例</h3>
+            <ul class="list">
+              <li><span class="icon">→</span><div>小規模事業場ほど、1人の不調が与える影響は大きくなります。</div></li>
+              <li><span class="icon">→</span><div>実施そのものより、制度を機能させる設計が重要です。</div></li>
+              <li><span class="icon">→</span><div>休職・離職・採用・引き継ぎコストを考えると、予防投資の方が長期的に安くなる場合があります。</div></li>
+            </ul>
+          </div>
+        </div>
+        <div class="panel card-pad video-card">
+          <div class="meta" style="margin-bottom:10px">PR動画</div>
+          <video controls playsinline preload="metadata" poster="assets/stress-check-map.jpg">
+            <source src="assets/stress-check-2028.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section id="cost" class="section">
+      <div class="container">
+        <span class="eyebrow">費用感と公的支援</span>
+        <h2>思ったより浅いハードル。<br>規模に合わせて始められます。</h2>
+        <p class="lead">資料にある考え方をベースに、コスト重視・バランス型・効果重視の3パターンで整理しています。</p>
+        <div class="pricing-grid">
+          <div class="price-card">
+            <span class="label">コスト重視</span>
+            <div class="price">数百円/人〜</div>
+            <p>WEBシステムの検査・集計を活用。20人規模なら年間数万円以内を目安に、自動化しながら最小構成で導入。</p>
+            <p class="note">担当者側の知識は必要ですが、まず始めるハードルを低くできます。</p>
+          </div>
+          <div class="price-card highlight">
+            <span class="label">バランス型</span>
+            <div class="price">相談しやすい設計</div>
+            <p>無料ツール＋スポット支援を組み合わせ、結果の活用や外部支援も視野に入れた設計です。</p>
+            <p class="note">費用と効果のバランスを取りたい事業場向き。</p>
+          </div>
+          <div class="price-card">
+            <span class="label">効果重視</span>
+            <div class="price">2.3万円/人〜</div>
+            <p>スポット産業医の面接指導などを組み合わせ、案内から集計・活用まで一歩踏み込んで支援。</p>
+            <p class="note">対応品質や担当者負担軽減を重視する場合に向いています。</p>
+          </div>
+        </div>
+        <div class="asset-grid">
+          <div class="card asset-card">
+            <h3>公的支援も活用できます</h3>
+            <ul class="list">
+              <li><span class="icon">✓</span><div>地域産業保健センター：50人未満の事業場なら無料で医師の面接指導・相談が利用できる場合があります。</div></li>
+              <li><span class="icon">✓</span><div>団体経由産業保健活動推進助成金：50人未満の事業場が対象となる制度があるため、個別確認が有効です。</div></li>
+              <li><span class="icon">✓</span><div>小規模事業場ストレスチェック実施マニュアル：説明資料として活用しやすい無料資料です。</div></li>
+            </ul>
+          </div>
+          <div class="card asset-card">
+            <h3>健康経営へつながる最終目的地</h3>
+            <p>フェーズ1の現状診断、フェーズ2の体制設計支援、フェーズ3の年次PDCAサポートへ進むことで、健康経営優良法人認定を目指す土台づくりに接続できます。</p>
+            <div class="quote">「義務化対応」を入口にしながら、採用力強化・定着支援・組織改善へ広げることが、社労士の提案価値です。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="materials" class="section">
+      <div class="container">
+        <span class="eyebrow">資料・ビジュアル</span>
+        <h2>そのまま提案に使える、<br>動画と解説資料もセットで。</h2>
+        <div class="asset-grid">
+          <div class="panel image-card">
+            <img src="assets/stress-check-map.jpg" alt="ストレスチェック対策の航海図">
+            <div class="card-pad">
+              <h3 style="margin:0 0 8px;color:var(--navy)">航海図インフォグラフィック</h3>
+              <p class="meta">顧問先への説明にも使いやすい一覧図です。</p>
+            </div>
+          </div>
+          <div class="card asset-card">
+            <h3>解説PDFをダウンロード</h3>
+            <p>現状把握、体制設計、規程整備、個人ケア、集団分析、公的支援、費用感、健康経営への接続までを整理した資料です。</p>
+            <a class="inline" href="assets/Navigating_the_Stress_Check_Voyage.pdf" target="_blank" rel="noopener">📄 PDFを見る</a>
+            <a class="inline" href="assets/stress-check-2028.mp4" target="_blank" rel="noopener">🎬 動画を見る</a>
+            <p class="kome" style="margin-top:16px">※ページ内の費用感や制度内容は、アップロード資料に基づく整理です。実際の運用時は最新の法令・制度情報をご確認ください。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">よくある質問</span>
+        <h2>導入前に気になりやすいポイント</h2>
+        <div class="faq-grid">
+          <details open>
+            <summary>50人未満の事業場でも、今から準備した方がよいですか？</summary>
+            <p>はい。完全義務化に向けた流れが見えているため、現状確認・規程整備・相談導線づくりなど、今のうちから段階的に始める方がスムーズです。</p>
+          </details>
+          <details>
+            <summary>社労士はどこまで関われますか？</summary>
+            <p>実施者そのものではなく、制度設計、導入プロデュース、規程整備、外部機関調整、個人ケア導線、集団分析後の職場改善提案などで価値を発揮できます。</p>
+          </details>
+          <details>
+            <summary>費用を抑えて始める方法はありますか？</summary>
+            <p>あります。厚労省システムの活用や、地域産業保健センター・助成金などの公的支援を組み合わせることで、負担を抑えた設計が可能です。</p>
+          </details>
+          <details>
+            <summary>健康経営優良法人認定にもつながりますか？</summary>
+            <p>はい。ストレスチェックの実施・活用は、健康経営の取り組みとして連動しやすく、年次PDCA支援を通じて認定支援へ発展させやすいテーマです。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="cta">
+      <div class="container cta-grid">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.16);color:#fff">無料相談・資料請求</span>
+          <h2>2028年義務化に向けた準備を、<br>今から一緒に始めませんか？</h2>
+          <p>
+            顧問先の現状に合わせて、どこから着手すべきかを整理します。
+            「まずはチェックリストで現状を見たい」「提案用の説明資料がほしい」「健康経営につなげたい」など、気軽にご相談ください。
+          </p>
+        </div>
+        <div class="panel card-pad">
+          <ul class="contact-list">
+            <li><strong>相談内容の例</strong><br>現状診断 / 体制設計 / 規程整備 / 集団分析 / 健康経営認定支援</li>
+            <li><strong>ご連絡先</strong><br>sample@example.com<br><span class="kome" style="color:rgba(255,255,255,.8)">※公開時は実際のメールアドレスや申込フォームURLに差し替えてください。</span></li>
+            <li><strong>CTAボタン</strong><br><a href="mailto:sample@example.com" class="btn btn-secondary" style="margin-top:10px">メールで相談する</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>© Stress Check Support Landing Page</div>
+      <div class="kome" style="margin-top:8px;color:rgba(255,255,255,.68)">本LPは、アップロードされた画像・動画・PDFをもとに構成した静的HTMLです。制度や費用の最終確認は、最新の公表情報をご確認ください。</div>
+    </div>
+  </footer>
+
+  <a class="sticky-cta" href="#contact">無料相談はこちら</a>
+</body>
+</html>
